@@ -36,6 +36,10 @@ services:
         target: /var/www/html/LocalSettings.php
         read_only: true
       - type: bind
+        source: container_tmp
+        target: /tmp
+        read_only: false
+      - type: bind
         source: ../mediawiki/bin
         target: /scripts
         read_only: false

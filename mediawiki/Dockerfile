@@ -5,7 +5,7 @@ RUN apt-get update && \
     apt-get clean
 
 WORKDIR /var/www/html/extensions
-RUN git clone https://github.com/MoratNZ/MakePdfBook.git && git -C MakePdfBook checkout v4.1.0
+RUN git clone https://github.com/MoratNZ/MakePdfBook.git && git -C MakePdfBook checkout v4.1.2
 
 WORKDIR /var/www/html
 

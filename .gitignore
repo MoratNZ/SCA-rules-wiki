@@ -5,3 +5,5 @@ test/*
 # needed to manually unpack images into this dir, we don't want to commit the unpacked ones
 dev_environment/context/images
 dev_environment/context/db_data
+
+dev_environment/container_tmp
